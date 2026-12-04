@@ -1,4 +1,10 @@
 [
  {"code": "Lasco", "name": "Lasco C3", "url": "../lasco/", "base": "../../frames/lasco", "sizes": [160, 512, 1024]},
- {"code": "LascoSmall", "name": "Lasco 512", "url": "../lasco-small/", "base": "../../frames/lasco", "sizes": [160, 512]}
+ {"code": "LascoSmall", "name": "Lasco 512", "url": "../lasco-small/", "base": "../../frames/lasco", "sizes": [160, 512]},
+ {"code": "PmHeq", "name": "PmHeq (AIA, 2023–2024)", "url": "../pmheq/", "base": "https://pub-f9c167ea90524e0e8eab38ebc983d591.r2.dev/pmheq", "sizes": [160, 512, 1024]},
+ {"code": "PmCh2", "name": "PmCh2 (AIA, 2023–2024)", "url": "../pmch2/", "base": "https://pub-f9c167ea90524e0e8eab38ebc983d591.r2.dev/pmch2", "sizes": [160, 512, 1024]},
+ {"code": "CoroHole", "name": "CoroHole (AIA 171+193)", "url": "../ch/", "base": "https://pub-f9c167ea90524e0e8eab38ebc983d591.r2.dev/ch", "sizes": [160, 512, 1024]},
+ {"code": "HCw", "name": "HCw (AIA 193)", "url": "../hcw/", "base": "https://pub-f9c167ea90524e0e8eab38ebc983d591.r2.dev/hcw", "sizes": [160, 512, 1024]},
+ {"code": "HMII", "name": "HMII (kontinuum)", "url": "../hmii/", "base": "https://pub-f9c167ea90524e0e8eab38ebc983d591.r2.dev/hmii", "sizes": [160, 512, 1024]},
+ {"code": "HMIB", "name": "HMIB (magnetogram)", "url": "../hmib/", "base": "https://pub-f9c167ea90524e0e8eab38ebc983d591.r2.dev/hmib", "sizes": [160, 512, 1024]}
 ]
